@@ -1,0 +1,5 @@
+ollama
+pymupdf
+chromadb
+sentence-transformers
+streamlit
